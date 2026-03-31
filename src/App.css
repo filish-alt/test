@@ -1,0 +1,188 @@
+.mobile-app {
+  max-width: 430px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 16px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 22px;
+}
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.summary-left {
+  display: grid;
+  gap: 12px;
+  grid-template-rows: 1fr 1fr;
+}
+
+.daily-card,
+.no-payment-card {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.panel {
+  border-radius: 14px;
+  padding: 14px;
+}
+
+.card {
+  background: #ffffff;
+  position: relative;
+}
+
+.latest {
+  background: transparent;
+  padding-inline: 0;
+}
+
+h2 {
+  margin: 0 0 8px;
+  font-size: 17px;
+}
+
+.balance {
+  font-size: 30px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.transactions {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.transaction-item {
+  width: 100%;
+  border: 0;
+  border-radius: 14px;
+  background: #ffffff;
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.tx-icon {
+  width: 40px;
+  height: 30px;
+  border-radius: 8px;
+  background: #ececec;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #555555;
+}
+
+.tx-icon-apple {
+  background: #000000;
+  color: #ffffff;
+}
+
+.tx-icon-apple-gradient {
+  background: linear-gradient(135deg, #2c7cff 0%, #1fbe74 42%, #f4cf3d 62%, #1f6dff 100%);
+  color: #ffffff;
+}
+
+.apple-glyph {
+  font-size: 18px;
+  line-height: 1;
+  transform: translateY(-1px);
+}
+
+.tx-main {
+  min-width: 0;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.tx-name {
+  font-weight: 700;
+}
+
+.tx-description,
+.tx-date,
+.tx-user {
+  font-size: 12px;
+  color: #6f6f6f;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.tx-amount {
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.credit {
+  color: #0b9f56;
+}
+
+.debit {
+  color: #d64545;
+}
+
+.back-btn {
+  border: 0;
+  background: transparent;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid #efefef;
+}
+
+.detail-row:last-child {
+  border-bottom: 0;
+}
+
+.card-date {
+  margin-top: 8px;
+  font-size: 12px;
+  color: #6f6f6f;
+}
+
+.no-payment-icon {
+  position: absolute;
+  right: 14px;
+  bottom: 12px;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #d7d7d7;
+  color: #4f4f4f;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
